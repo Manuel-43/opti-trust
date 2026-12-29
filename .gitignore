@@ -1,0 +1,14 @@
+# Never commit private signing keys. Only public keys (*.pub) are tracked.
+keys/*
+!keys/*.pub
+*.key
+
+# Generated output
+demo_data/
+results/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Raw photos stay local until you decide to publish the dataset
+data/
