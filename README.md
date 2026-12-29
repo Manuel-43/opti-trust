@@ -4,7 +4,16 @@
 
 Counterfeit chips (recycled parts that have been sanded, re-coated and re-marked, then sold as new) end up in cars, aircraft, medical and defense systems. Visual inspection is the first and cheapest screening step, but it depends on the inspector's eye. OptiTrust makes that step **measurable and repeatable** using controlled lighting physics, and **auditable** using signed, hash-chained records.
 
-> Status: early development (started December 2026). The pipeline is tested on synthetic data. Results on real parts will be added as they are collected.
+> Status: early development (started December 2026). The pipeline is tested on synthetic data. Results on real parts will be added as they are collected.!
+
+![OptiTrust imaging rig: camera above the part, with raking light, cross-polarizers and a 365 nm UV source](docs/imaging-rig.png)
+
+### Demo on synthetic data
+
+![Synthetic demo: suspect scores, trade-off curve and strongest signals](docs/synthetic-demo.png)
+
+*These results come from simulated parts, used to test the pipeline. They are not real-world accuracy. Results on real chips will replace this chart.*
+
 
 ## How it works
 
